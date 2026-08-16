@@ -1,0 +1,15 @@
+[
+    { "id": 1, "name": "Usuario Normal", "email": "usuario@ejemplo.com", "rol": "usuario", "telefono": "612345678", "dni": "11111111A" },
+    { "id": 2, "name": "Usuario Normal 2", "email": "usuario2@ejemplo.com", "rol": "usuario", "telefono": "622345678", "dni": "22222222B" },
+    { "id": 3, "name": "Usuario Normal 3", "email": "usuario3@ejemplo.com", "rol": "usuario", "telefono": "632345678", "dni": "33333333C" },
+    { "id": 4, "name": "Usuario Normal 4", "email": "usuario4@ejemplo.com", "rol": "usuario", "telefono": "642345678", "dni": "44444444D" },
+    { "id": 5, "name": "Usuario Normal 5", "email": "usuario5@ejemplo.com", "rol": "usuario", "telefono": "652345678", "dni": "55555555E" },
+    { "id": 6, "name": "Usuario Normal 6", "email": "usuario6@ejemplo.com", "rol": "usuario", "telefono": "662345678", "dni": "66666666F" },
+    { "id": 7, "name": "Administrador", "email": "admin@ejemplo.com", "rol": "admin", "telefono": "600111222", "dni": "77777777G" },
+    { "id": 8, "name": "Administrador 2", "email": "admin2@ejemplo.com", "rol": "admin", "telefono": "600111333", "dni": "88888888H" },
+    { "id": 9, "name": "Administrador 3", "email": "admin3@ejemplo.com", "rol": "admin", "telefono": "600111444", "dni": "99999999J" },
+    { "id": 10, "name": "Admin Maestro", "email": "adminmaestro@ejemplo.com", "rol": "admin_maestro", "telefono": "600222111", "dni": "10101010K" },
+    { "id": 11, "name": "Admin Maestro 2", "email": "adminmaestro2@ejemplo.com", "rol": "admin_maestro", "telefono": "600222222", "dni": "11101110L" },
+    { "id": 12, "name": "Admin Maestro 3", "email": "adminmaestro3@ejemplo.com", "rol": "admin_maestro", "telefono": "600222333", "dni": "12101210M" }
+]
+

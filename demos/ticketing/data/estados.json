@@ -1,0 +1,6 @@
+[
+    { "id": 1, "nombre": "abierto" },
+    { "id": 2, "nombre": "en_proceso" },
+    { "id": 3, "nombre": "resuelto" },
+    { "id": 4, "nombre": "cerrado" }
+]

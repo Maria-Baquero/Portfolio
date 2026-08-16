@@ -1,0 +1,16 @@
+[
+    { "id": 1, "id_ticket": 1, "id_usuario": 2, "usuario_nombre": "Usuario Normal 2", "contenido": "He vuelto a probar esta mañana y el problema de accesibilidad sigue apareciendo en la misma pantalla.", "created_at": "2026-08-11 12:10:00" },
+    { "id": 2, "id_ticket": 1, "id_usuario": 10, "usuario_nombre": "Admin Maestro", "contenido": "Gracias por el aviso, lo hemos revisado y ya está corregido. Puedes cerrar sesión y volver a entrar para comprobarlo.", "created_at": "2026-08-11 13:05:00" },
+
+    { "id": 3, "id_ticket": 5, "id_usuario": 2, "usuario_nombre": "Usuario Normal 2", "contenido": "Es urgente, no puedo acceder al software desde esta mañana y lo necesito para trabajar.", "created_at": "2026-08-11 09:20:00" },
+    { "id": 4, "id_ticket": 5, "id_usuario": 10, "usuario_nombre": "Admin Maestro", "contenido": "Estamos en ello, parece un problema de licencias. Te confirmamos en cuanto lo tengamos solucionado.", "created_at": "2026-08-11 09:45:00" },
+
+    { "id": 5, "id_ticket": 9, "id_usuario": 1, "usuario_nombre": "Usuario Normal", "contenido": "El hardware sigue haciendo el mismo ruido raro al encenderlo, adjunto que ya lo comenté la semana pasada.", "created_at": "2026-08-11 10:00:00" },
+    { "id": 6, "id_ticket": 9, "id_usuario": 10, "usuario_nombre": "Admin Maestro", "contenido": "Vamos a pasar por tu puesto esta semana para revisarlo en persona.", "created_at": "2026-08-11 10:30:00" },
+
+    { "id": 7, "id_ticket": 14, "id_usuario": 1, "usuario_nombre": "Usuario Normal", "contenido": "La impresora ya funciona correctamente, gracias por la rapidez.", "created_at": "2026-08-11 15:00:00" },
+    { "id": 8, "id_ticket": 14, "id_usuario": 11, "usuario_nombre": "Admin Maestro 2", "contenido": "Perfecto, cerramos el ticket entonces. Cualquier cosa nos avisas de nuevo.", "created_at": "2026-08-11 15:10:00" },
+
+    { "id": 9, "id_ticket": 22, "id_usuario": 4, "usuario_nombre": "Usuario Normal 4", "contenido": "La impresora del segundo piso ya se ha quedado sin tóner otra vez.", "created_at": "2026-08-11 16:00:00" },
+    { "id": 10, "id_ticket": 22, "id_usuario": 12, "usuario_nombre": "Admin Maestro 3", "contenido": "Encargado, en unos días llega el nuevo cartucho y se resuelve.", "created_at": "2026-08-11 16:20:00" }
+]

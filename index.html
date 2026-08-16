@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com"
+    />
+    <title>Portfolio - Desarrolladora Web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+  </head>
+  <body>
+    <!-- Navegación -->
+    <nav class="navbar" role="navigation" aria-label="Navegación principal">
+      <div class="nav-brand">
+        <a href="#inicio">Mi Portfolio</a>
+      </div>
+      <button class="hamburger" aria-expanded="false" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+        <li><a href="#formacion" class="nav-link">Formación</a></li>
+        <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+      </ul>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main>
+      <section id="sobre-mi" class="section animate-on-scroll">
+        <h2>Sobre Mí</h2>
+        <div class="about-content">
+          <p>
+            Soy una desarrolladora web junior con formación en Desarrollo de
+            Aplicaciones Web (DAW). Me apasiona crear soluciones digitales
+            funcionales y bien diseñadas, combinando código limpio con buenas
+            prácticas de desarrollo.
+          </p>
+          <p>
+            Mi stack principal incluye HTML, CSS, JavaScript, Node.js y PHP con
+            Laravel. También tengo experiencia con despliegues en AWS y
+            herramientas de desarrollo asistido por IA como Kiro.
+          </p>
+        </div>
+      </section>
+
+      <section id="formacion" class="section animate-on-scroll">
+        <h2>Formación</h2>
+        <div class="education-content">
+          <article class="education-item">
+            <h3>Grado Superior en DAW - Desarrollo de Aplicaciones Web</h3>
+            <p class="education-meta">IES Aguadulce, Almería | 2021 – 2026</p>
+            <p>
+              Formación completa en desarrollo frontend y backend, bases de
+              datos relacionales, despliegue de aplicaciones y metodologías
+              ágiles. Trabajo Final de Grado: Sistema de Ticketing con Laravel.
+            </p>
+          </article>
+          <br /><br />
+          <article class="education-item">
+            <h3>Bachillerato en Ciencias Sociales</h3>
+            <p class="education-meta">
+              IES Alixar, Castilleja de la Cuesta | 2012 – 2015
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experiencia" class="section animate-on-scroll">
+        <h2>Experiencia</h2>
+        <div class="experience-content">
+          <article class="experience-item">
+            <h3>Prácticas en Desarrollo Web</h3>
+            <p class="experience-meta">
+              Agilia Center S.L | Enero 2026 – Abril 2026
+            </p>
+            <br />
+            <ul class="experience-tasks">
+              <li>
+                Desarrollo de funcionalidades backend con Node.js y Express,
+                integrando APIs RESTful
+              </li>
+              <li>Gestión de bases de datos MySQL y diseño de consultas</li>
+              <li>
+                Uso de Git para control de versiones y trabajo colaborativo
+              </li>
+              <li>
+                Participación en reuniones de equipo siguiendo metodología Scrum
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="proyectos" class="section animate-on-scroll">
+        <h2>Proyectos</h2>
+        <div id="projects-grid" class="projects-grid"></div>
+      </section>
+    </main>
+
+    <!-- Modal Preview -->
+    <div id="preview-modal" class="modal" role="dialog" aria-modal="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Cerrar">&times;</button>
+        <iframe
+          class="preview-iframe"
+          title="Preview del proyecto"
+          sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- Fallback sin JavaScript -->
+    <noscript>
+      <div class="noscript-content">
+        <h1>Portfolio - Desarrollador Web</h1>
+        <h2>Sobre Mí</h2>
+        <h2>Formación</h2>
+        <h2>Experiencia</h2>
+        <h2>Proyectos</h2>
+        <ul>
+          <li>
+            <a
+              href="https://github.com/Maria-Baquero/AWSProject.git"
+              rel="noopener noreferrer"
+              target="_blank"
+              >Aplicación Web con Kiro + AWS - Repositorio</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/Maria-Baquero/Ticketing.git"
+              rel="noopener noreferrer"
+              target="_blank"
+              >Sistema de Ticketing TFG - Repositorio</a
+            >
+          </li>
+        </ul>
+      </div>
+    </noscript>
+
+    <!-- Scripts -->
+    <script src="js/navigation.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

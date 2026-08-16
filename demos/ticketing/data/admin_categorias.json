@@ -1,0 +1,5 @@
+[
+    { "admin_id": 7, "admin_nombre": "Administrador", "categorias": [1, 2] },
+    { "admin_id": 8, "admin_nombre": "Administrador 2", "categorias": [3, 4] },
+    { "admin_id": 9, "admin_nombre": "Administrador 3", "categorias": [5, 6, 7] }
+]

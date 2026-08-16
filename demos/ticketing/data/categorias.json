@@ -1,0 +1,9 @@
+[
+    { "id": 1, "nombre": "hardware" },
+    { "id": 2, "nombre": "software" },
+    { "id": 3, "nombre": "sistemas" },
+    { "id": 4, "nombre": "redes" },
+    { "id": 5, "nombre": "impresoras" },
+    { "id": 6, "nombre": "accesibilidad" },
+    { "id": 7, "nombre": "otros" }
+]
