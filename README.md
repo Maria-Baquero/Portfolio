@@ -1,4 +1,4 @@
-# Portfolio de Desarrollador Web
+# Portfolio María Baquero
 
 Portfolio web de una desarrolladora junior, construido con HTML, CSS y JavaScript vanilla. 
 
