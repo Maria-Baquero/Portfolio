@@ -110,7 +110,7 @@ body {
   position: relative;
 }
 
-/* Líneas de luz fluidas de fondo, construidas con SVG (no es una imagen descargada) */
+/* Líneas de luz fluidas de fondo, construidas con SVG  */
 body::before {
   content: "";
   position: fixed;
